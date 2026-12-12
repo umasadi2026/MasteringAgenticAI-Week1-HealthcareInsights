@@ -1,0 +1,6 @@
+Plan_ID,Plan_Name,Insurance_Company,Plan_Type,Metal_Level,Coverage_Year,Monthly_Premium,Annual_Deductible,Annual_Out_of_Pocket_Max,Primary_Care_Copay,Specialist_Copay,Generic_Drug_Copay,Coinsurance_Percent,Coverage_Type,Plan_Status
+PLN001,Demo Bronze HMO,Demo Health Insurance,HMO,Bronze,2026,380,6000,9000,45,85,20,40,Individual,Active
+PLN002,Demo Silver HMO,Demo Health Insurance,HMO,Silver,2026,490,3000,7500,25,55,15,30,Individual,Active
+PLN003,Demo Silver PPO,Demo Health Insurance,PPO,Silver,2026,560,2500,7000,30,60,15,25,Individual,Active
+PLN004,Demo Gold EPO,Demo Health Insurance,EPO,Gold,2026,650,1000,5000,20,40,10,20,Individual,Active
+PLN005,Demo Platinum PPO,Demo Health Insurance,PPO,Platinum,2026,790,250,2500,10,25,5,10,Individual,Active
