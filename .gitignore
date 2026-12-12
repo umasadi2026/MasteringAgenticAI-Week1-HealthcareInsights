@@ -1,0 +1,30 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Streamlit secrets and local environment variables
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Uploaded or source data: keep healthcare datasets out of version control
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+data/
+uploads/
+
+# Local/editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
