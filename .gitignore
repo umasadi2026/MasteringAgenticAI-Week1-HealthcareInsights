@@ -13,12 +13,22 @@ dist/
 .env.*
 !.env.example
 
-# Uploaded or source data: keep healthcare datasets out of version control
+# Uploaded or source data: ignore by default, except the approved synthetic sample assets below
 *.csv
 *.tsv
 *.xlsx
 *.xls
 *.parquet
+*.pdf
+*.docx
+!sample_data/Member_Data.csv
+!sample_data/Claims_Data.csv
+!sample_data/Plans_Data.csv
+!sample_data/MasteringAgenticAI-Week1-ProjectQs.xlsx
+!sample_data/context/Claims_Data_Context.pdf
+!sample_data/context/Member_Data_Context.pdf
+!sample_data/context/Plans_Data_Context.pdf
+!project_docs/MasteringAgenticAI-Week1-Prompts.docx
 data/
 uploads/
 
