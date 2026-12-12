@@ -589,3 +589,66 @@ def plans_dashboard(df: pd.DataFrame | None) -> None:
         if "Metal_Level" in view:
             counts = view["Metal_Level"].fillna("Unknown").value_counts().rename_axis("Metal level").reset_index(name="Plans")
             fig = px.pie(counts, names="Metal level", values="Plans", hole=.38)
+        else:
+            fig = None
+        chart_panel("7 · Plans by metal level", fig)
+    with right:
+        if {"Monthly_Premium", "Annual_Deductible"}.issubset(view.columns):
+            fig = px.scatter(view, x="Monthly_Premium", y="Annual_Deductible", color=label, hover_name=label)
+            fig.update_xaxes(tickprefix="$", tickformat=",")
+            fig.update_yaxes(tickprefix="$", tickformat=",")
+        else:
+            fig = None
+        chart_panel("8 · Monthly premium versus annual deductible", fig)
+    left, right = st.columns(2)
+    with left:
+        simple_bar("9 · Coinsurance percentage by plan", "Coinsurance_Percent", PALETTE[5])
+    with right:
+        if {"Monthly_Premium", "Annual_Out_of_Pocket_Max"}.issubset(view.columns):
+            cost = view[[label, "Monthly_Premium", "Annual_Out_of_Pocket_Max"]].copy()
+            cost["Annual premium"] = cost["Monthly_Premium"] * 12
+            cost = cost.rename(columns={"Annual_Out_of_Pocket_Max": "Annual OOP maximum"}).melt(id_vars=label, value_vars=["Annual premium", "Annual OOP maximum"], var_name="Cost component", value_name="Dollars")
+            fig = px.bar(cost, x=label, y="Dollars", color="Cost component", barmode="stack", color_discrete_sequence=PALETTE[:2])
+            fig.update_yaxes(tickprefix="$", tickformat=",")
+        else:
+            fig = None
+        chart_panel("10 · Annual premium plus annual OOP maximum", fig, "Annual premium is monthly premium × 12; the OOP maximum uses the source field as provided.")
+
+
+def main() -> None:
+    add_styles()
+    st.markdown(
+        f'<div class="hero"><h1>🩺 {APP_TITLE}</h1>'
+        '<p>Upload member, claims, and plan CSVs to explore clear, interactive healthcare analytics.</p></div>',
+        unsafe_allow_html=True,
+    )
+    upload_tab, member_tab, claims_tab, plans_tab = st.tabs(["Upload", "Member Data", "Claims Data", "Plans Data"])
+    with upload_tab:
+        st.subheader("Upload your datasets")
+        st.caption("Upload any combination of the three CSVs. Each dashboard becomes available as its file is added.")
+        st.info("Uploads are held in this app session and are not saved to disk. Use an organization-approved environment for sensitive data.", icon="🔒")
+        a, b, c = st.columns(3)
+        with a:
+            member_df = upload_section("Member", "Member data CSV", "member_upload")
+        with b:
+            claims_df = upload_section("Claims", "Claims data CSV", "claims_upload")
+        with c:
+            plans_df = upload_section("Plans", "Plans data CSV", "plans_upload")
+        for message in cross_file_messages(member_df, claims_df, plans_df):
+            st.warning(message)
+        if not any([member_df is not None, claims_df is not None, plans_df is not None]):
+            st.markdown("#### Getting started")
+            st.write("Choose one to three CSV files above. The dashboards use the uploaded field names and show a message when a required field is unavailable.")
+    member_df = st.session_state.get("df_Member")
+    claims_df = st.session_state.get("df_Claims")
+    plans_df = st.session_state.get("df_Plans")
+    with member_tab:
+        member_dashboard(member_df, plans_df)
+    with claims_tab:
+        claims_dashboard(claims_df, member_df, plans_df)
+    with plans_tab:
+        plans_dashboard(plans_df)
+
+
+if __name__ == "__main__":
+    main()
