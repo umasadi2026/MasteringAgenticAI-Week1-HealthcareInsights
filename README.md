@@ -48,3 +48,13 @@ Uploaded CSVs are parsed in memory for the active Streamlit session. The app doe
 ## Visual design
 
 The UI uses a light blue and purple palette, interactive Plotly charts, compact summary metrics, and concise data-quality messages.
+
+## Bundled synthetic sample files
+
+The repository includes synthetic sample data for demonstrations:
+
+- `sample_data/`: member, claims, and plans CSVs plus the question workbook.
+- `sample_data/context/`: supporting context PDFs for each dataset.
+- `project_docs/`: the project prompt document.
+
+These files are synthetic demonstration data. They are not loaded automatically; select them from the Upload tab when you want to explore the sample dashboards.
