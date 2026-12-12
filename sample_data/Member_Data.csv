@@ -1,0 +1,51 @@
+Member_ID,First_Name,Last_Name,Date_of_Birth,Age,Sex,City,State,Marital_Status,Preferred_Language,Employment_Status,Plan_ID,Enrollment_Start_Date,Enrollment_End_Date,Member_Status,Primary_Care_Provider,Chronic_Condition
+MEM001,Nathan,Foster,1962-07-20,64,Male,Syracuse,NY,Single,English,Employed,PLN001,2026-01-01,,Active,Demo PCP 04,None
+MEM002,Alice,Diaz,1969-02-12,57,Female,Buffalo,NY,Widowed,English,Self-Employed,PLN002,2026-01-01,,Active,Demo PCP 11,None
+MEM003,Ryan,Shah,1989-02-22,37,Male,Hartford,CT,Divorced,English,Employed,PLN004,2026-01-01,,Active,Demo PCP 03,Type 2 Diabetes
+MEM004,Mia,Kim,1982-10-21,44,Female,Syracuse,NY,Married,English,Not Employed,PLN003,2026-01-01,,Active,Demo PCP 02,None
+MEM005,Gabriel,Carter,2004-01-17,22,Male,Boston,MA,Married,Spanish,Employed,PLN005,2026-01-01,,Active,Demo PCP 08,None
+MEM006,Elijah,Taylor,1970-08-08,56,Male,Springfield,MA,Divorced,English,Employed,PLN005,2026-01-01,,Active,Demo PCP 10,None
+MEM007,Logan,Bennett,1968-12-20,57,Male,Albany,NY,Single,English,Employed,PLN002,2026-01-01,,Active,Demo PCP 11,Hypertension
+MEM008,Jacob,Bell,1967-08-08,59,Male,Worcester,MA,Married,English,Self-Employed,PLN002,2026-01-01,,Active,Demo PCP 09,Asthma
+MEM009,James,Santos,1981-08-23,45,Male,Buffalo,NY,Divorced,English,Employed,PLN002,2026-01-01,,Active,Demo PCP 03,Type 2 Diabetes
+MEM010,Ryan,Reyes,1999-02-21,27,Male,Worcester,MA,Single,Spanish,Employed,PLN001,2026-01-01,,Active,Demo PCP 01,Type 2 Diabetes
+MEM011,Charlotte,Bell,1967-08-13,59,Female,Albany,NY,Divorced,English,Employed,PLN002,2026-01-01,,Active,Demo PCP 02,Asthma
+MEM012,Grace,Patel,1992-08-24,34,Female,Syracuse,NY,Divorced,Spanish,Employed,PLN005,2026-01-01,,Active,Demo PCP 01,Hypertension
+MEM013,Nora,Cooper,1970-09-05,56,Female,Springfield,MA,Single,English,Not Employed,PLN002,2026-01-01,,Active,Demo PCP 01,None
+MEM014,Nora,Parker,1997-09-18,29,Female,Buffalo,NY,Single,English,Not Employed,PLN001,2026-01-01,,Active,Demo PCP 03,None
+MEM015,Adam,Lee,1971-07-02,55,Male,Buffalo,NY,Widowed,English,Student,PLN001,2026-01-01,,Active,Demo PCP 08,None
+MEM016,Isabella,Foster,1966-10-08,60,Female,Manchester,CT,Single,Spanish,Employed,PLN004,2026-01-01,,Active,Demo PCP 04,None
+MEM017,Mia,Miller,1995-05-05,31,Female,Boston,MA,Widowed,English,Not Employed,PLN001,2026-01-01,,Active,Demo PCP 04,Type 2 Diabetes
+MEM018,Leah,Taylor,1987-08-10,39,Female,Syracuse,NY,Married,English,Student,PLN004,2026-01-01,,Active,Demo PCP 04,Hypertension
+MEM019,Noah,Taylor,1997-10-23,29,Male,Worcester,MA,Married,English,Self-Employed,PLN003,2026-01-01,,Active,Demo PCP 02,Asthma
+MEM020,Samuel,Chen,1966-03-02,60,Male,Syracuse,NY,Divorced,Other,Employed,PLN003,2026-01-01,,Active,Demo PCP 12,None
+MEM021,Zoe,Nguyen,1982-12-09,43,Female,Worcester,MA,Married,English,Self-Employed,PLN001,2026-01-01,,Active,Demo PCP 09,Type 2 Diabetes
+MEM022,Adrian,Bennett,1977-01-17,49,Male,Hartford,CT,Divorced,English,Employed,PLN005,2026-01-01,,Active,Demo PCP 01,None
+MEM023,David,Hayes,1998-11-02,28,Male,New Haven,CT,Single,English,Employed,PLN001,2026-01-01,,Active,Demo PCP 07,Asthma
+MEM024,Elijah,Rivera,1988-06-28,38,Male,Hartford,CT,Single,English,Employed,PLN004,2026-01-01,,Active,Demo PCP 10,None
+MEM025,Chloe,Flores,1966-06-10,60,Female,New Haven,CT,Married,English,Retired,PLN004,2026-01-01,,Active,Demo PCP 08,None
+MEM026,Mason,Foster,1987-05-27,39,Male,Worcester,MA,Divorced,Spanish,Employed,PLN001,2026-01-01,,Active,Demo PCP 02,High Cholesterol
+MEM027,Maya,Ross,2005-01-05,21,Female,Syracuse,NY,Single,English,Employed,PLN003,2026-01-01,,Active,Demo PCP 06,Hypertension
+MEM028,Owen,Nguyen,1963-12-20,62,Male,New Haven,CT,Married,English,Employed,PLN004,2026-01-01,,Active,Demo PCP 05,None
+MEM029,Leo,Davis,1994-11-09,32,Male,Boston,MA,Married,English,Employed,PLN002,2026-01-01,,Active,Demo PCP 11,Type 2 Diabetes
+MEM030,Elena,Parker,1993-03-22,33,Female,Manchester,CT,Single,English,Employed,PLN003,2026-01-01,,Active,Demo PCP 07,None
+MEM031,Jasmine,Price,1977-08-06,49,Female,Syracuse,NY,Single,English,Not Employed,PLN001,2026-01-01,,Active,Demo PCP 01,Asthma
+MEM032,Alice,Nguyen,1992-04-21,34,Female,Albany,NY,Divorced,English,Not Employed,PLN002,2026-01-01,,Active,Demo PCP 12,Type 2 Diabetes
+MEM033,Mason,Singh,1966-02-02,60,Male,Syracuse,NY,Married,English,Employed,PLN003,2026-01-01,,Active,Demo PCP 12,High Cholesterol
+MEM034,Aaron,Flores,1964-12-06,61,Male,Syracuse,NY,Divorced,English,Employed,PLN005,2026-01-01,,Active,Demo PCP 02,None
+MEM035,Maya,Foster,1980-12-09,45,Female,Boston,MA,Divorced,English,Student,PLN002,2026-01-01,,Active,Demo PCP 08,High Cholesterol
+MEM036,Elena,Ellis,1976-02-11,50,Female,Albany,NY,Divorced,English,Self-Employed,PLN004,2026-01-01,,Active,Demo PCP 11,None
+MEM037,Leah,Taylor,1996-03-15,30,Female,Springfield,MA,Single,English,Employed,PLN005,2026-01-01,,Active,Demo PCP 07,None
+MEM038,Amelia,Singh,1963-11-04,63,Female,Hartford,CT,Single,English,Employed,PLN005,2026-01-01,,Active,Demo PCP 01,None
+MEM039,Chloe,Bell,1971-01-09,55,Female,Worcester,MA,Divorced,Spanish,Not Employed,PLN004,2026-01-01,,Active,Demo PCP 04,None
+MEM040,Chloe,Wright,1967-03-04,59,Female,Hartford,CT,Divorced,English,Employed,PLN003,2026-01-01,,Active,Demo PCP 07,None
+MEM041,Charlotte,Cooper,1972-03-05,54,Female,Springfield,MA,Widowed,Spanish,Not Employed,PLN002,2026-01-01,,Active,Demo PCP 06,Asthma
+MEM042,Sophia,Morgan,1979-08-06,47,Female,Hartford,CT,Single,English,Employed,PLN001,2026-01-01,,Active,Demo PCP 03,Asthma
+MEM043,Samuel,Kim,1965-08-08,61,Male,New Haven,CT,Divorced,English,Employed,PLN003,2026-01-01,,Active,Demo PCP 09,None
+MEM044,Henry,Singh,1986-11-09,40,Male,Buffalo,NY,Married,English,Not Employed,PLN004,2026-01-01,,Active,Demo PCP 02,None
+MEM045,Grace,Ellis,2007-07-07,19,Female,New Haven,CT,Single,English,Not Employed,PLN003,2026-01-01,,Active,Demo PCP 07,None
+MEM046,Noah,Lee,2005-11-06,21,Male,Boston,MA,Married,English,Employed,PLN005,2026-01-01,,Active,Demo PCP 10,Type 2 Diabetes
+MEM047,Alice,Park,1992-01-08,34,Female,Buffalo,NY,Divorced,English,Retired,PLN002,2026-01-01,,Active,Demo PCP 12,Hypertension
+MEM048,David,Diaz,1997-03-25,29,Male,New Haven,CT,Divorced,English,Employed,PLN001,2026-01-01,,Active,Demo PCP 04,None
+MEM049,Harper,Foster,1984-07-27,42,Female,Syracuse,NY,Widowed,English,Employed,PLN001,2026-01-01,,Active,Demo PCP 03,Type 2 Diabetes
+MEM050,Ethan,Singh,1983-06-03,43,Male,Albany,NY,Married,English,Self-Employed,PLN003,2026-01-01,,Active,Demo PCP 02,None
