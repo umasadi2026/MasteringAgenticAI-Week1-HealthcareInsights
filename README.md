@@ -4,7 +4,7 @@ A small Streamlit app for exploring up to three healthcare CSVs through four tab
 
 ## Reusable project setup
 
-This repository is designed as a reusable starter: keep the app code and configuration under version control, then upload each organization's CSVs at runtime. Data files, local secrets, and virtual environments are excluded through `.gitignore`.
+This repository is designed as a reusable starter: keep the app code and configuration under version control, then upload each organization's CSVs at runtime. New data files, local secrets, and virtual environments are ignored by default; the synthetic demo assets listed below are explicit exceptions.
 
 After cloning the repository, open PowerShell in the project folder and run:
 
